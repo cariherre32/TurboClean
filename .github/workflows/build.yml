@@ -1,9 +1,6 @@
 name: Compilar TurboClean APK (Android 16 & 17)
 
 on:
-name: Compilar TurboClean APK (Android 16 & 17)
-
-on:
   push:
     branches: [ main, master ]
   workflow_dispatch:
